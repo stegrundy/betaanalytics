@@ -1,0 +1,9 @@
+name: "vite-react"
+type: "App"
+description: "Client App with navigation. No database."
+base_reference: "vite-react"
+template_image: "https://img.writer.com/app-images/agent/templates/template-2.png"
+projectType: app
+# Patch package.json to match original template name
+package_patches:
+  name: "vite-react"

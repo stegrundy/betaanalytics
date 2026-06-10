@@ -1,0 +1,22 @@
+[
+  "components.json",
+  "package.json",
+  "tsconfig.json",
+  "tsconfig.app.json",
+  "tsconfig.node.json",
+  "tsconfig.backend.json",
+  "src/index.css",
+  "src/main.tsx",
+  "src/router.tsx",
+  "src/lib/utils.ts",
+  "src/hooks/use-mobile.tsx",
+  "src/hooks/use-theme.ts",
+  "eslint.config.js",
+  "index.html",
+  "src/components/COMPONENTS.md",
+  "src/components/ThemeToggle.tsx",
+  "src/components/app-sidebar.tsx",
+  "src/pages/HomePage.tsx",
+  "backend/index.ts",
+  "wrangler.jsonc"
+]

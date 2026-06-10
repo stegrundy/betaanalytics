@@ -1,0 +1,23 @@
+/**
+ * Wrangler config for deploying this SPA with Workers Static Assets.
+ * Uses the Cloudflare Vite plugin for dev and production builds.
+ */
+ {
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "my-writer-app",
+	"main": "backend/index.ts",
+	"compatibility_date": "2025-04-24",
+	"assets": {
+		"not_found_handling": "single-page-application",
+		// If using cron triggers, add "/_cron" to run_worker_first: ["/_api/*", "/_cron"]
+		"run_worker_first": ["/_api/*"]
+	},
+	// Uncomment below to enable scheduled cron triggers.
+	// The platform calls POST /_cron on your worker at the specified times (UTC).
+	// You must also add "/_cron" to run_worker_first above and add a POST /_cron
+	// route in backend/index.ts. Uses standard 5-field cron syntax (no seconds).
+	// "triggers": { "crons": ["0 * * * *"] },
+	"dev": {
+		"ip": "*"
+	}
+}

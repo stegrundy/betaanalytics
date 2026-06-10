@@ -1,0 +1,15 @@
+{
+  "packageManager": "npm",
+  "port": 3200,
+  "imagesDirectory": "public",
+  "scripts": {
+    "install": "install",
+    "preview": "watch"
+  },
+  "healthCheck": {
+    "port": 3200,
+    "timeout": 60,
+    "retries": 30,
+    "interval": 2
+  }
+}
